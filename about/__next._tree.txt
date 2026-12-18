@@ -1,4 +1,4 @@
-:HL["/vicaric/_next/static/css/7cff55959434b1a3.css","style"]
+:HL["/vicaric/_next/static/css/e438c5a2f95de910.css","style"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":{"n":"slug","t":"c","k":"about","s":["_not-found","_global-error","api-off","icon.svg","robots.txt","sitemap.xml"]},"h":96,"c":"$Q2"}]]
-0:{"b":"DH0brq40LbBo7QVZpdh_G","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"US62BR2jhfrqKaBvIJTCf","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
