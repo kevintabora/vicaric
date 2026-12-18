@@ -3,7 +3,7 @@
     "label": "BUSINESS TRANSITION & EXECUTION",
     "title": "Navigate change.",
     "text": [
-      "Vicaric helps organizations manage workforce transitions, close operational gaps, and move business priorities forward. We bring practical leadership experience and focused execution to the moments when businesses need them most."
+      "Vicaric helps organizations support employees through workforce changes and keep commercial and operational priorities on track."
     ],
     "second": "Maintain momentum.",
     "caption": "Built for businesses in motion.",
@@ -28,49 +28,13 @@
     "work": {
       "label": "WHAT WE DO",
       "title": "Two practices. One purpose.",
-      "text": [
-        "We support both sides of business transition through specialized, complementary services."
-      ]
+      "text": []
     },
-    "clients": {
-      "label": "OUR CLIENTS",
-      "title": "Built for organizations in motion.",
-      "text": [
-        "We work with organizations facing workforce changes, growth opportunities, and execution challenges across different stages of business development."
-      ]
-    },
-    "industries": [
-      [
-        "BPOs and shared services",
-        "Workforce restructuring, employee transitions, and operational continuity."
-      ],
-      [
-        "Technology companies and startups",
-        "Flexible execution support during growth, organizational change, and commercial expansion."
-      ],
-      [
-        "Multinationals and foreign entrants",
-        "Local operational support, market entry coordination, and partner management in the Philippines."
-      ],
-      [
-        "HR and people leaders",
-        "Structured transition programs, employee communication, and outplacement support."
-      ],
-      [
-        "CEOs and founders",
-        "Focused commercial and operational support when internal capacity is limited."
-      ],
-      [
-        "Consulting firms and SMEs",
-        "Project-based execution, proposal development, and business development support."
-      ]
-    ],
     "difference": {
-      "label": "OUR DIFFERENCE",
-      "title": "Grounded in real operating experience.",
+      "label": "About Vicaric",
+      "title": "Experience on both sides of change.",
       "text": [
-        "Business transitions require more than recommendations. They require an understanding of how organizations operate, how decisions affect people, and what it takes to move from intention to delivery.",
-        "Vicaric brings an operator's perspective to consulting, combining practical leadership experience with a focused, human-centered approach."
+        "Before founding Vicaric, Pia Gutierrez led operations across six countries, managing teams of more than 2,000 people. She brings that experience to decisions about how to support employees and keep the business running through change."
       ]
     },
     "strengths": [
@@ -91,29 +55,6 @@
         "Local business knowledge informed by international operating experience."
       ]
     ],
-    "process": {
-      "label": "HOW WE WORK",
-      "title": "From understanding to execution.",
-      "text": []
-    },
-    "steps": [
-      [
-        "01 — Understand",
-        "We begin by understanding your business context, immediate priorities, and the people affected."
-      ],
-      [
-        "02 — Define",
-        "Together, we establish the scope, expected outcomes, responsibilities, and appropriate engagement model."
-      ],
-      [
-        "03 — Deliver",
-        "We provide focused support aligned with the agreed priorities and practical requirements of your organization."
-      ],
-      [
-        "04 — Review",
-        "We assess progress, identify remaining needs, and determine the appropriate next steps."
-      ]
-    ],
     "lead": {
       "label": "OUR LEADERSHIP",
       "title": "Experience that understands both sides of change.",
@@ -132,9 +73,7 @@
     "close": {
       "label": "",
       "title": "What is your business navigating next?",
-      "text": [
-        "Whether you are managing a workforce transition, addressing an execution gap, or preparing for your next stage of growth, we can help you explore the right way forward."
-      ]
+      "text": []
     }
   },
   "about": {
@@ -282,7 +221,63 @@
       "label": "",
       "title": "Let's define what support looks like for you.",
       "text": []
-    }
+    },
+    "clients": {
+      "label": "OUR CLIENTS",
+      "title": "Built for organizations in motion.",
+      "text": [
+        "We work with organizations facing workforce changes, growth opportunities, and execution challenges across different stages of business development."
+      ]
+    },
+    "industries": [
+      [
+        "BPOs and shared services",
+        "Workforce restructuring, employee transitions, and operational continuity."
+      ],
+      [
+        "Technology companies and startups",
+        "Flexible execution support during growth, organizational change, and commercial expansion."
+      ],
+      [
+        "Multinationals and foreign entrants",
+        "Local operational support, market entry coordination, and partner management in the Philippines."
+      ],
+      [
+        "HR and people leaders",
+        "Structured transition programs, employee communication, and outplacement support."
+      ],
+      [
+        "CEOs and founders",
+        "Focused commercial and operational support when internal capacity is limited."
+      ],
+      [
+        "Consulting firms and SMEs",
+        "Project-based execution, proposal development, and business development support."
+      ]
+    ],
+    "process": {
+      "label": "HOW WE WORK",
+      "title": "From understanding to execution.",
+      "text": []
+    },
+    "steps": [
+      [
+        "01 — Understand",
+        "We begin by understanding your business context, immediate priorities, and the people affected."
+      ],
+      [
+        "02 — Define",
+        "Together, we establish the scope, expected outcomes, responsibilities, and appropriate engagement model."
+      ],
+      [
+        "03 — Deliver",
+        "We provide focused support aligned with the agreed priorities and practical requirements of your organization."
+      ],
+      [
+        "04 — Review",
+        "We assess progress, identify remaining needs, and determine the appropriate next steps."
+      ]
+    ]
   },
   "practices": [
     {
@@ -369,7 +364,7 @@
         "label": "",
         "title": "Exit well. Land better.",
         "text": [
-          "Structured employee transition and outplacement support that helps organizations navigate workforce changes with professionalism, dignity, and care."
+          "Help employees prepare for their next role with outplacement support, career coaching, and interview practice."
         ]
       },
       "points": [
@@ -504,7 +499,7 @@
         "label": "",
         "title": "From pitch to progress.",
         "text": [
-          "Commercial and operational execution support for organizations that need to move priorities forward without the delays of building a permanent team."
+          "Get hands-on help developing proposals, coordinating projects, or entering the Philippine market."
         ]
       },
       "points": [

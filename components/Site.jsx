@@ -83,7 +83,7 @@ function Panels({ home }) {
               </small>
               <h3>{s.title}</h3>
               <Text s={s} />
-              <List items={home ? v.points : v.capabilities} />
+              {!home && <List items={v.capabilities} />}
               <CTA plain to={v.url}>
                 Explore {v.name}
               </CTA>
@@ -155,40 +155,15 @@ function Home({ p }) {
         </div>
         <Photo name="atrium" hero />
       </div>
-      <section className="wrap split reality">
+      <Panels home />
+      <section className="wrap split reality items-center">
         <Photo name="discussion" />
         <div>
-          <Intro s={p.challenge} />
-          <Rows items={p.issues} />
-        </div>
-      </section>
-      <Panels home />
-      <Split s={p.clients} items={p.industries} />
-      <div className="tint">
-        <Split s={p.difference} items={p.strengths}>
-          <CTA plain to="/about">
-            Get to know Vicaric
+          <Intro s={p.difference} />
+          <CTA plain to="/about#leadership">
+            Meet Pia Gutierrez
           </CTA>
-        </Split>
-      </div>
-      <section className="wrap">
-        <Intro s={p.process} />
-        <div className="steps">
-          <Rows items={p.steps} />
         </div>
-      </section>
-      <Split s={p.lead}>
-        <Profile person={d.team[0]} short />
-        <CTA plain to="/about#leadership">
-          Meet our leadership
-        </CTA>
-      </Split>
-      <section className="wrap">
-        <Intro s={p.reading} />
-        <Articles />
-        <CTA plain to="/insights">
-          Explore all insights
-        </CTA>
       </section>
     </>
   );
@@ -304,7 +279,14 @@ function Inside({ p, path }) {
       ) : path === "/services" ? (
         <>
           <Panels />
+          <Split s={p.clients} items={p.industries} />
           <Split s={p.models} items={p.options} />
+          <section className="wrap">
+            <Intro s={p.process} />
+            <div className="steps">
+              <Rows items={p.steps} />
+            </div>
+          </section>
         </>
       ) : service ? (
         <>
