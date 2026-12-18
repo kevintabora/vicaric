@@ -1,0 +1,21 @@
+{
+  "title": "Start a conversation",
+  "intro": "Share a few details about your requirements. We will review your inquiry and contact you to discuss the appropriate next steps.",
+  "areas": [
+    "Workforce transition and outplacement",
+    "Commercial execution and business development",
+    "Operational support",
+    "Philippine market entry",
+    "Strategic partnerships",
+    "General business inquiry",
+    "Other"
+  ],
+  "placeholder": "Tell us about your business requirements, challenges, or the type of support you are looking for.",
+  "warning": "Please avoid including confidential employee records, sensitive personal information, or proprietary business documents in your initial inquiry.",
+  "consent": "I acknowledge the Privacy Notice and agree that Vicaric may use the information provided to respond to my inquiry.",
+  "submit": "Send inquiry",
+  "loading": "Sending your inquiry...",
+  "success": "Thank you for reaching out.",
+  "thanks": "Your inquiry has been received. We will review the information you provided and contact you using the details you submitted.",
+  "error": "We couldn't send your inquiry at this time. Please try again. If the problem persists, contact us through our published email address."
+}

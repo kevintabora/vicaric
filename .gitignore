@@ -1,0 +1,8 @@
+node_modules/
+.next/
+.env*
+!.env.example
+*.pptx
+*.log
+.vercel/
+qa[0-9]*.jpg
