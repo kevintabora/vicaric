@@ -1,0 +1,51 @@
+1:"$Sreact.fragment"
+2:"static/chunks/568-aceb081e0d867e50.js"
+3:"static/chunks/389-02c04e363ab30aca.js"
+4:"static/chunks/app/page-f15fe857f4e7d677.js"
+5:I[9568,["568","$2","389","$3","974","$4"],""]
+6:"static/chunks/app/layout-28966658aaf59163.js"
+7:I[3572,["568","$2","177","$6"],"default"]
+8:I[1133,[],""]
+9:I[4297,[],""]
+22:"ViewportBoundary"
+23:I[1872,[],"$22"]
+24:"MetadataBoundary"
+25:I[1872,[],"$24"]
+26:"$Sreact.suspense"
+:HL["/vicaric/_next/static/css/7cff55959434b1a3.css","style"]
+b:X
+e:X
+e:C
+f:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@type\":\"Article\",\"headline\":\"Closing the gap between strategy and execution\",\"publisher\":{\"@type\":\"Organization\",\"name\":\"Vicaric\",\"url\":\"https://kevintabora.github.io/vicaric\"},\"author\":{\"@type\":\"Organization\",\"name\":\"Vicaric Insights\"}}"}}],[["$","div",null,{"className":"tint","children":["$","section",null,{"className":"wrap inner ","children":[["$","div",null,{"children":[["$","div",null,{"className":"crumb","children":[["$","$L5",null,{"href":"/","children":"Home"}]," /"," ",["$","$L5",null,{"href":"/insights","children":"Insights"}]," ","/ ","Article"]}],["$","small",null,{"children":"Commercial Execution"}],["$","h1",null,{"children":"Closing the gap between strategy and execution"}],[["$","p","Business priorities can stall when organizations lack the immediate capacity to execute. Focused external support offers another way to move important work forward.",{"children":"Business priorities can stall when organizations lack the immediate capacity to execute. Focused external support offers another way to move important work forward."}]],"$undefined"]}],"$undefined"]}]}],["$","article",null,{"className":"wrap prose","children":[["$","small",null,{"children":"Vicaric Insights"}],[["$","p","0",{"children":"A business strategy can be well considered and commercially sound while still struggling to gain momentum."}],["$","p","1",{"children":"The challenge is often not the absence of direction, but the absence of sufficient time, ownership, or execution capacity."}],"$L10","$L11","$L12","$L13","$L14","$L15","$L16","$L17","$L18","$L19","$L1a","$L1b","$L1c","$L1d","$L1e"],"$L1f"]}]],"$undefined"],null,"$L20"]}],"p":"$@21","v":null,"s":"$b"}}]]
+c:[["children",{"s":{"n":"slug","t":"c","k":"insights/closing-the-execution-gap","s":["_not-found","_global-error","api-off","icon.svg","robots.txt","sitemap.xml"]},"h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","template":["$","$L9",null,{}]}]]}],"p":"$@d","v":"$e","s":"$b"},"c":"$Qf"}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/vicaric/_next/static/css/7cff55959434b1a3.css","precedence":"next"}]],["$","html",null,{"lang":"en","children":["$","body",null,{"children":[["$","$L5",null,{"className":"skip","href":"#main","children":"Skip to content"}],["$","$L7",null,{"nav":{"About":"/about","Services":"/services","Insights":"/insights","Contact":"/contact"},"services":[["Next Well","/services/next-well"],["Pitch Bridge","/services/pitch-bridge"]]}],["$","main",null,{"id":"main","children":["$","$L8",null,{"parallelRouterKey":"children","template":["$","$L9",null,{}],"notFound":[["$","section",null,{"className":"wrap","children":[["$","small",null,{"children":"404"}],["$","h1",null,{"children":"This page has moved on."}],["$","p",null,{"children":"The page you are looking for may have been moved or is no longer available."}],["$","$L5",null,{"className":"btn","href":"/","children":"Return home"}]," ",["$","$L5",null,{"className":"link","href":"/services","children":"Explore our services"}]]}],[]]}]}],["$","footer",null,{"children":["$","div",null,{"className":"wrap","children":[["$","div",null,{"className":"foot","children":[["$","div",null,{"children":[["$","$L5",null,{"href":"/","className":"logo","children":"Vicaric"}],["$","p",null,{"children":"Business transition and execution support for organizations in motion."}],["$","$L5",null,{"href":"/contact","children":"Let’s talk about your next move ↗"}]]}],[["$","div","Company",{"children":[["$","strong",null,{"children":"Company"}],[["$","$L5","/about",{"href":"/about","children":"About"}],["$","$L5","/about#leadership",{"href":"/about#leadership","children":"Leadership & Expertise"}],["$","$L5","/insights",{"href":"/insights","children":"Insights"}],["$","$L5","/contact",{"href":"/contact","children":"Contact"}]]]}],["$","div","Our practices",{"children":[["$","strong",null,{"children":"Our practices"}],[["$","$L5","/services/next-well",{"href":"/services/next-well","children":"Next Well"}],["$","$L5","/services/pitch-bridge",{"href":"/services/pitch-bridge","children":"Pitch Bridge"}]]]}],["$","div","Information",{"children":[["$","strong",null,{"children":"Information"}],[["$","$L5","/privacy",{"href":"/privacy","children":"Privacy Notice"}],["$","$L5","/terms",{"href":"/terms","children":"Website Terms"}]]]}]]]}],["$","div",null,{"className":"flex justify-between gap-4 border-t pt-6 text-sm","children":[["$","span",null,{"children":["© ",2026," Vicaric. All rights reserved."]}],"Philippines"]}]]}]}]]}]}]]}],"p":"$@a","v":null,"s":"$b"},"c":"$Qc"},"h":{"r":["$","$1","h",{"children":[null,["$","$L23",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L25",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$26",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Closing the gap between strategy and execution | Vicaric"}],["$","meta","1",{"name":"description","content":"Business priorities can stall when organizations lack the immediate capacity to execute. Focused external support offers another way to move important work forward."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","link","3",{"rel":"canonical","href":"https://kevintabora.github.io/vicaric/insights/closing-the-execution-gap/"}],["$","meta","4",{"property":"og:title","content":"Closing the gap between strategy and execution | Vicaric"}],["$","meta","5",{"property":"og:description","content":"Business priorities can stall when organizations lack the immediate capacity to execute. Focused external support offers another way to move important work forward."}],["$","meta","6",{"property":"og:url","content":"https://kevintabora.github.io/vicaric/insights/closing-the-execution-gap/"}],["$","meta","7",{"property":"og:image","content":"https://kevintabora.github.io/vicaric/images/atrium.webp"}],["$","meta","8",{"property":"og:type","content":"article"}],["$","meta","9",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","10",{"name":"twitter:title","content":"Closing the gap between strategy and execution | Vicaric"}],["$","meta","11",{"name":"twitter:description","content":"Business priorities can stall when organizations lack the immediate capacity to execute. Focused external support offers another way to move important work forward."}],["$","meta","12",{"name":"twitter:image","content":"https://kevintabora.github.io/vicaric/images/atrium.webp"}],"$L27","$L28"]}]}],null]}],null]}],"p":"$@29","v":null,"s":"$b"}},"u":"$@2a","b":"DH0brq40LbBo7QVZpdh_G"}
+2b:I[9869,["568","$2","389","$3","974","$4"],"default"]
+2c:I[1872,[],"OutletBoundary"]
+2e:I[2569,[],"IconMark"]
+10:["$","h2","2",{"children":"Identify the actual bottleneck"}]
+11:["$","p","3",{"children":"Before adding resources, organizations should determine what is preventing progress."}]
+12:["$","p","4",{"children":"The issue may be unclear responsibilities, competing priorities, insufficient specialist capability, or a temporary gap in operational capacity."}]
+13:["$","p","5",{"children":"Different bottlenecks require different responses."}]
+14:["$","h2","6",{"children":"Define the work before defining the team"}]
+15:["$","p","7",{"children":"Permanent hiring is one way to address capacity constraints, but it is not always the most appropriate immediate response."}]
+16:["$","p","8",{"children":"For defined initiatives, organizations can begin by clarifying the expected deliverables, required expertise, dependencies, and timeline."}]
+17:["$","p","9",{"children":"This helps determine whether project-based, temporary, or ongoing support is more suitable."}]
+18:["$","h2","10",{"children":"Maintain clear accountability"}]
+19:["$","p","11",{"children":"External support should not create ambiguity around ownership. Both parties should understand who makes decisions, who delivers the work, and how progress will be assessed."}]
+1a:["$","p","12",{"children":"Clear expectations are particularly important when external practitioners work alongside existing teams."}]
+1b:["$","h2","13",{"children":"Build continuity into the engagement"}]
+1c:["$","p","14",{"children":"Execution support should consider what happens after the immediate work is completed. Documentation, knowledge transfer, and clear handover arrangements can help organizations retain the value created during an engagement."}]
+1d:["$","h2","15",{"children":"Move from intention to delivery"}]
+1e:["$","p","16",{"children":"Pitch Bridge is designed to help organizations address commercial and operational execution gaps through focused support aligned with defined business priorities."}]
+1f:["$","$L5",null,{"href":"/services/pitch-bridge","className":"btn","children":["Explore Pitch Bridge",["$","$L2b",null,{"icon":{"name":"arrow-right","size":24,"node":[["path",{"d":"M5 12h14","key":"1ays0h"}],["path",{"d":"m12 5 7 7-7 7","key":"xquz4c"}]]},"size":20}]]}]
+20:["$","$L2c",null,{"children":["$","$26",null,{"name":"Next.MetadataOutlet","children":"$@2d"}]}]
+27:["$","link","13",{"rel":"icon","href":"/vicaric/icon.svg?299545f0cf998a79","type":"image/svg+xml","sizes":"any"}]
+28:["$","$L2e","14",{}]
+b:300
+2d:null
+2a:true
+b:C
+d:"$undefined"
+a:"$undefined"
+29:"$undefined"
+21:"$undefined"

@@ -1,0 +1,4 @@
+User-Agent: *
+Disallow: /
+
+Sitemap: https://kevintabora.github.io/vicaric/sitemap.xml
